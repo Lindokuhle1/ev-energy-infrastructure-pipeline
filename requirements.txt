@@ -1,0 +1,24 @@
+
+# API communication
+requests
+
+# Environment configuration
+python-dotenv
+
+# Database
+SQLAlchemy
+psycopg[binary]
+
+# Data processing
+pandas
+numpy
+
+# Data validation
+pydantic
+
+# Testing
+pytest
+pytest-cov
+
+# Logging and utilities
+python-dateutil
